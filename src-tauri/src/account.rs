@@ -203,12 +203,7 @@ async fn login(
                 .set_serial_number("0".to_string())
                 .set_storage(create_sideloading_storage(app)?)
                 // just temporary while waiting for the anisette servers to start reporting this
-                .set_client_info_override(Some(AnisetteClientInfo {
-                    client_info:
-                        "<MacBookPro17,1> <Mac OS X;27.2.1;26B131> <com.apple.AuthKit/1 (com.apple.akd/1.0)>"
-                            .to_string(),
-                    user_agent: "akd/1.0 CFNetwork/3896.200.61 Darwin/27.2.0".to_string(),
-                }))
+                .set_client_info_override(None)
                 .set_url(&anisette_url),
         )
         .login(password, Box::new(tfa_closure))
