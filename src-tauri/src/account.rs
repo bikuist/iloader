@@ -1,7 +1,6 @@
 use futures::FutureExt;
 use isideload::{
     anisette::{
-        AnisetteClientInfo,
         remote_v3::{ANISETTE_STATE_KEY, RemoteV3AnisetteProvider},
     },
     auth::apple_account::{AppleAccount, TwoFactorCallbackParams, TwoFactorCallbackResponse},
